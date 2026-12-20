@@ -3,6 +3,7 @@ pandas
 shapely
 openpyxl
 matplotlib
+mapclassify
 requests
 scipy
 seaborn
